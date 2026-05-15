@@ -22,7 +22,7 @@ export const Hero = () => {
               <StampBadge className="mb-6 lg:ml-2" />
             </motion.div>
             
-            <h1 className="text-5xl md:text-7xl lg:text-8xl leading-[0.9] mb-8 text-text">
+            <h1 className="text-[clamp(2.75rem,8vw,8rem)] leading-[0.9] mb-8 text-text uppercase md:normal-case">
               Najlepsze <br />
               <span className="text-yellow italic">Lato Twojego </span> <br />
               Życia!
