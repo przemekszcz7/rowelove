@@ -71,7 +71,7 @@ export const Reviews = () => {
       </div>
       
       {/* Decorative sun rays */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] aspect-square bg-[radial-gradient(circle,rgba(245,200,66,0.06)_0%,transparent_70%)] pointer-events-none -z-10" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl aspect-square bg-[radial-gradient(circle,rgba(245,200,66,0.06)_0%,transparent_70%)] pointer-events-none -z-10" />
     </section>
   );
 };
