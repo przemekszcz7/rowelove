@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700..900;1,9..144,700..900&family=Nunito:wght@400;500;700;800&family=DM+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", serif;
+  --font-sans: "Nunito", sans-serif;
+  --font-mono: "DM Mono", monospace;
+
+  --color-bg: #FFFDF5;
+  --color-bg-section: #FFFAEA;
+  --color-bg-cream: #FFF5D6;
+  --color-yellow: #F5C842;
+  --color-yellow-deep: #E0A800;
+  --color-yellow-light: #FFF0A0;
+  --color-text: #2A2010;
+  --color-text-muted: #7A6A40;
+  --color-accent: #F5C842;
+  --color-border: #F0E5B0;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans selection:bg-yellow/30;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-black tracking-tight;
+  }
+}
+
+.sunburst {
+  background: radial-gradient(circle, rgba(245,200,66,0.15) 0%, transparent 70%);
+}
+
+.polka-dots {
+  background-image: radial-gradient(#FFF0A0 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+.wavy-divider {
+  width: 100%;
+  height: 60px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.markdown-body h1 {
+  @apply text-4xl mb-6;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.float-animation {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes slow-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.rotate-slow {
+  animation: slow-rotate 60s linear infinite;
+}
+
