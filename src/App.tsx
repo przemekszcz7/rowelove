@@ -13,7 +13,7 @@ import { Footer } from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="min-h-screen selection:bg-yellow selection:text-text">
+    <div className="min-h-screen overflow-x-hidden selection:bg-yellow selection:text-text">
       <Navbar />
       <main>
         <Hero />
